@@ -108,4 +108,10 @@ Variance % = DIVIDE([Total Variance], [Total Budget], 0)
 
 The dashboard transforms financial data into actionable business insights through interactive reporting and variance analysis. The identified budget overrun of 11.89% highlights the need for stronger cost controls, improved financial planning and continuous expenditure monitoring.
 
-This
+This project demonstrates the practical application of financial analytics and business intelligence to support strategic financial decision making.
+
+## Author
+
+# Harsh Patel
+
+Financial Analyst | FP&A | Financial Modeling | Power BI | SQL | Python
