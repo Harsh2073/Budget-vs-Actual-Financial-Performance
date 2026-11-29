@@ -25,7 +25,7 @@ This project demonstrates Financial Planning and Analysis (FP&A), variance analy
 
 ## Dashboard Preview
 
-![Dashboard Preview](Dashboard.png)
+![Dashboard Preview](Dashboard-View.png)
 
 ## Key Performance Indicators
 
