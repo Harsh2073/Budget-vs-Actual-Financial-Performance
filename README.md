@@ -112,6 +112,6 @@ This project demonstrates the practical application of financial analytics and b
 
 ## Author
 
-# Harsh Patel
+### Harsh Patel
 
 Financial Analyst | FP&A | Financial Modeling | Power BI | SQL | Python
